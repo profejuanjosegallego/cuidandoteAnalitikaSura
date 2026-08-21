@@ -16,7 +16,7 @@ def simular_credenciales_profesional():
     #Creando la lista global
     credenciales_profesionales=[]
     for i in range(800):
-        credencial_profesiona={
+        credencial_profesional={
             "id":random.randint(1,1000),
             "codigo_profesional":random.choice(codigos),
             "tipo_credencial":random.choice(tipos_credenciales),
@@ -26,6 +26,8 @@ def simular_credenciales_profesional():
             "vigente":random.choice(vigentes),
             "observación":random.choice(observaciones)
         }
+        credenciales_profesionales.append(credencial_profesional)
+    return(credenciales_profesionales)
 
     #id
     #codigo_profesional 

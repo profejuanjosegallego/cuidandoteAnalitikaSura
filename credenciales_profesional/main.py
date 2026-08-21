@@ -1,0 +1,7 @@
+import pandas as pd
+
+from credenciales_profesional.simular_crdenciales import simular_credenciales_profesional
+
+#creando un DataFrame para los datos simulados
+credenciales_profesionales=simular_credenciales_profesional(800)
+data_frame_original=pd.DataFrame(credenciales_profesionales)
