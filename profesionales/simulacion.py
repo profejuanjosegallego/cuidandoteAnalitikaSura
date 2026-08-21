@@ -26,6 +26,8 @@ def simular_profesionales():
             "tarifa_hora":random.choice(tarifas_hora),
             "activo":random.choice(activos)
         }
+        profesionales.append(profesional)
+    return profesionales
 
     # id
     # documento
