@@ -29,6 +29,8 @@ def simular_citas():
             "motivo":random.choice(motivos)
 
         }
+        citas.append(cita)
+    return(citas)
 
 
 
