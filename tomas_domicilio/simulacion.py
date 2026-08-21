@@ -23,9 +23,11 @@ def simular_tomas_domicilio():
             "hora_salida":random.choice(horas_salida),
             "direccion":random.choice(direcciones),
             "zona":random.choice(zonas),
-            "intento":random.choice(inte,ntos),
+            "intento":random.choice(intentos),
             "resultado_visita":random.choice(resultados_visita)
         }
+        tomas_domicilios.append(toma_domicilio)
+    return tomas_domicilios
 
     #id
     #codigo_muestra
